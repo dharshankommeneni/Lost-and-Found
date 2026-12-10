@@ -1,0 +1,13 @@
+{
+  "name": "findly-lost-and-found",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A privacy-first lost and found platform with explainable matching and recovery workflows.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
